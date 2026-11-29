@@ -14,9 +14,9 @@ to be a portfolio piece in its own right.
 The page is organized to read as evidence, not a GitHub dump:
 
 1. **Hero / positioning** — Software Engineer · Internal Tools & Platform, a proof strip
-   (project count, signed builds, cross-model review), and a sticky in-page nav.
+   (public source, signed builds, cross-model review), and a sticky in-page nav.
 2. **Work** — *Selected work* (four flagship cards: AnchorDesk, SpoolSmith, kvm-it,
-   flyw8t), then compact cards for every other project, grouped as Spillers Technology
+   flyw8t), with release-tagged screenshots and notes, then compact cards for the other projects, grouped as Spillers Technology
    products, personal projects (per the board's portfolio map) and AI & agent engineering,
    then the engineering lab. Each card shows the app's icon in a shared tile
    (`img/apps/`; projects without a mark get a monogram) and its released version, so
