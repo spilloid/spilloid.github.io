@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0805">
 <title>Joseph Spillers — Software Engineer, Internal Tools &amp; Platform</title>
-<meta name="description" content="Joseph Spillers builds internal tools for support teams, from MCP integrations for business apps to Windows provisioning, remote troubleshooting and deployment automation.">
+<meta name="description" content="Joseph Spillers builds internal tools for support teams, from MCP integrations for client software to Windows deployment, remote management, and ticketing.">
 
-<meta property="og:title" content="Joseph Spillers — Software Engineer, Internal Tools & Platform">
-<meta property="og:description" content="A look inside the tools I build for support teams, from the first boot on a repair bench to the ticket that records the work.">
+<meta property="og:title" content="Joseph Spillers — Software Engineer, Internal Tools &amp; Platform">
+<meta property="og:description" content="I work the service desk and build tools for whoever takes the next call. Explore my MCP integrations, open-source projects, and release process.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://spilloid.github.io/">
 <meta name="twitter:card" content="summary">
@@ -60,13 +60,13 @@
 		<div id="name">
 			<h1 class="quickFade delayOne">Joseph Spillers</h1>
 			<p class="roleLine quickFade delayOne">Software Engineer &middot; Internal Tools &amp; Platform</p>
-			<p class="heroTag quickFade delayTwo">I build tools for support teams. I start with the work they have to do twice.</p>
+			<p class="heroTag quickFade delayTwo">I work the service desk and build tools for whoever takes the next call.</p>
 			<ul class="proofStrip quickFade delayTwo" aria-label="At a glance">
-				<li><strong>Public</strong> source &amp; release notes</li>
-				<li><strong>Signed</strong>, verified Windows builds</li>
-				<li><strong>Cross-model</strong> code review</li>
+				<li><strong>Public</strong> code and release notes</li>
+				<li><strong>Signed</strong> Windows builds</li>
+				<li><strong>Self-hosted</strong> CI on Kubernetes</li>
 			</ul>
-			<a class="studioBadge quickFade delayTwo" href="https://spillerstech.us" target="_blank" rel="noopener"><span></span> Founder &amp; builder, Spillers Technology <i data-feather="arrow-up-right"></i></a>
+			<a class="studioBadge quickFade delayTwo" href="https://spillerstech.us" target="_blank" rel="noopener"><span></span> Founder, Spillers Technology <i data-feather="arrow-up-right"></i></a>
 		</div>
 
 		<div id="contactDetails" class="quickFade delayTwo">
@@ -84,8 +84,8 @@
 	</header>
 
 	<nav class="pageNav quickFade delayThree" aria-label="Page sections">
-		<a href="#work">Work</a>
-		<a href="#systems">Professional systems</a>
+		<a href="#systems">Internal tools</a>
+		<a href="#work">Projects</a>
 		<a href="#build">How I ship</a>
 		<a href="#experience">Experience</a>
 		<a href="#skills">Skills</a>
@@ -93,14 +93,46 @@
 
 	<main id="mainArea" class="quickFade delayThree">
 
+		<!-- ── Internal tools ───────────────────────────── -->
+		<section id="systems" aria-labelledby="systems-title">
+			<div class="sectionTitle"><h2 id="systems-title">Internal tools</h2></div>
+			<div class="sectionContent">
+				<h3 class="groupHeading">Moser Consulting <span>Service Desk Technician &middot; Aug 2026 &ndash; present</span></h3>
+				<p class="lead">When I find a faster way to solve a problem, I want our clients to get the same quick answer on my day off. That’s why I build and share Model Context Protocol (MCP) tools for the line-of-business applications we support.</p>
+
+				<div class="caseGrid">
+					<article class="caseStudy">
+						<span class="caseTag">PBX &middot; CRM &middot; RMM</span>
+						<h4>Where did that call go?</h4>
+						<p>Say a client tells us their desk phone never rang. While we’re still on the line, we can check the extension, look for a lockout, and see where the phone system routed the call.</p>
+						<p>Two technicians can ask an AI assistant the same question in different words. Once the assistant calls the tool, my code runs the same checks in the same order and returns the results in a consistent format. The technician decides what to do next.</p>
+						<p>I wrap other common tasks the same way, from looking up a customer in a CRM to running a live workstation check through an RMM agent or logging time in Jira. I use the app’s API first and Playwright for browser-only steps.</p>
+					</article>
+					<article class="caseStudy">
+						<span class="caseTag">Network discovery &middot; Remote access</span>
+						<h4>“The one by the front desk”</h4>
+						<p>That’s a perfectly good answer to “Which printer?” I build tools to find and troubleshoot the device remotely so the caller doesn’t have to hunt for an IP address.</p>
+					</article>
+					<article class="caseStudy">
+						<span class="caseTag">Intune &middot; BitLocker</span>
+						<h4>Before I hand over a PC</h4>
+						<p>I automate workstation setup and printer deployment. When a PC fails a compliance check, I work through Intune policies, BitLocker, and endpoint protection to find the cause.</p>
+					</article>
+				</div>
+				<h3 class="groupHeading">How I work with my team</h3>
+				<p>I like working in the office because I get to be on both sides of “Hey, how’d you do that?” I’ve learned a lot and made good friends just by pulling up a chair.</p>
+				<p>I ask my teammates which steps cost them the most time, then work with them from that first conversation through rollout. I share the tool, a short guide, and working examples. The best part is watching a teammate teach someone else how to use it.</p>
+			</div>
+		</section>
+
 		<!-- ── Work ─────────────────────────────────────────── -->
 		<section id="work" aria-labelledby="work-title">
-			<div class="sectionTitle"><h2 id="work-title">Work</h2></div>
+			<div class="sectionTitle"><h2 id="work-title">Projects</h2></div>
 			<div class="sectionContent">
-				<p class="lead">At Moser Consulting, I work on the service desk and <a href="#systems">build integrations for the apps we use every day</a>. The open-source projects below are my own, published through <a href="https://spillerstech.us" target="_blank" rel="noopener">Spillers Technology</a> and under my name.</p>
-				<p class="legend"><span class="statusPill s-ok">Released</span> 1.0 or later <span class="statusPill s-pre">Pre-1.0</span> works, still changing <span class="statusPill s-proto">Prototype</span> proving an idea</p>
+				<p class="lead">I publish my independent projects through <a href="https://spillerstech.us" target="_blank" rel="noopener">Spillers Technology</a> and under my own name.</p>
+				<p class="legend"><span class="statusPill s-ok">Released</span> 1.0 or later <span class="statusPill s-pre">Pre-1.0</span> still evolving <span class="statusPill s-proto">Prototype</span> testing an idea</p>
 
-				<h3 class="groupHeading">Selected work <span>&middot; four that show the range</span></h3>
+				<h3 class="groupHeading">Selected projects <span>Some screenshots show earlier builds.</span></h3>
 				<div class="featureGrid">
 
 					<article class="featureCard">
@@ -108,17 +140,17 @@
 							<span class="appIcon lg"><img src="img/apps/anchordesk.png" alt="" width="56" height="56"></span>
 							<div>
 								<h4 class="projectName"><a href="https://spillerstech.us/AnchorDesk/" target="_blank" rel="noopener">AnchorDesk</a></h4>
-								<p class="featureTag">A service desk that also sees the machines behind the tickets</p>
+								<p class="featureTag">Tickets, device history, and service deadlines</p>
 							</div>
-							<span class="statusPill s-ok">Released &middot; v2.11.0</span>
+							<span class="statusPill s-ok">Released &middot; v2.14.1</span>
 						</div>
 						<img class="workShot" src="img/work/anchordesk.webp" width="820" height="547" loading="lazy" decoding="async" alt="Ticket board with assignments and service-level deadlines">
-						<p>A technician can open a device, see its linked tickets, and check the project contract that sets a ticket&rsquo;s response and resolution targets. NetViz supplies the inventory across customer sites.</p>
+						<p>I built AnchorDesk so a technician can see a device’s ticket history and check the response and resolution times in each project’s contract. NetViz supplies the inventory for each site.</p>
 						<ul class="featurePoints">
-							<li>Moving a ticket to another project recalculates its deadline from the original creation time.</li>
-							<li>The upgrade check from 2.10 to 2.11 preserved existing devices, probe credentials, and ticket links.</li>
+							<li>Move a ticket to another project and the new contract applies. The deadline still counts from the moment the ticket was opened.</li>
+							<li>My upgrade test from 2.10 to 2.11 preserved devices, probe credentials, and ticket links.</li>
 						</ul>
-						<div class="projectFoot"><span class="projectLang">React &middot; Fastify &middot; Prisma &middot; PostgreSQL</span><a href="https://github.com/Spillers-Technology/AnchorDesk/releases/tag/v2.11.0" target="_blank" rel="noopener" aria-label="anchordesk v2.11.0 release notes">Release notes</a></div>
+						<div class="projectFoot"><span class="projectLang">React &middot; Fastify &middot; Prisma &middot; PostgreSQL</span><a href="https://github.com/Spillers-Technology/AnchorDesk/releases/tag/v2.14.1" target="_blank" rel="noopener" aria-label="AnchorDesk v2.14.1 release notes">Release notes</a></div>
 					</article>
 
 					<article class="featureCard">
@@ -126,17 +158,17 @@
 							<span class="appIcon lg"><img src="img/apps/spoolsmith.png" alt="" width="56" height="56"></span>
 							<div>
 								<h4 class="projectName"><a href="https://spilloid.github.io/spoolsmith/" target="_blank" rel="noopener">SpoolSmith</a></h4>
-								<p class="featureTag">Copy a working Windows printer, driver included, to the next PC</p>
+								<p class="featureTag">The old PC already knows how to print</p>
 							</div>
-							<span class="statusPill s-ok">Released &middot; v1.6.1</span>
+							<span class="statusPill s-ok">Released &middot; v1.6.2</span>
 						</div>
-						<img class="workShot" src="img/work/spoolsmith.webp" width="729" height="420" loading="lazy" decoding="async" alt="Printer set review with a separate driver check and setup plan for each queue">
-						<p>Copy a working Windows printer with its driver, or open a whole set on the next PC. The desktop app shows a plan for each queue. Choose which ones to set up and copy the results into the ticket.</p>
+						<img class="workShot" src="img/work/spoolsmith.webp" width="729" height="420" loading="lazy" decoding="async" alt="SpoolSmith showing three printer queues with driver status and an installation plan for each">
+						<p>SpoolSmith saves printer queues and any drivers Windows can export to a file. Open the file on the new PC, review each setup plan, and choose the printers to install.</p>
 						<ul class="featurePoints">
-							<li>Checks the driver architecture and required files before reusing an installation.</li>
-							<li>The desktop app and CLI ship together in a signed MSI or portable ZIP.</li>
+							<li>It checks driver architecture and required files, then gives you results to paste into the ticket.</li>
+							<li>The desktop app and CLI ship together in a signed MSI or a portable ZIP.</li>
 						</ul>
-						<div class="projectFoot"><span class="projectLang">Go &middot; Windows &middot; Intune</span><a href="https://github.com/spilloid/spoolsmith/releases/tag/v1.6.1" target="_blank" rel="noopener" aria-label="spoolsmith v1.6.1 release notes">Release notes</a></div>
+						<div class="projectFoot"><span class="projectLang">Go &middot; Windows &middot; Intune</span><a href="https://github.com/spilloid/spoolsmith/releases/tag/v1.6.2" target="_blank" rel="noopener" aria-label="SpoolSmith v1.6.2 release notes">Release notes</a></div>
 					</article>
 
 					<article class="featureCard">
@@ -144,15 +176,15 @@
 							<span class="appIcon lg"><img src="img/apps/kvmit.png" alt="" width="56" height="56"></span>
 							<div>
 								<h4 class="projectName"><a href="https://spilloid.github.io/kvm-it/" target="_blank" rel="noopener">kvm-it</a></h4>
-								<p class="featureTag">A KVM for the machine that has nothing on it yet</p>
+								<p class="featureTag">A KVM for a PC with no operating system yet</p>
 							</div>
 							<span class="statusPill s-pre">Pre-1.0 &middot; v0.8.2</span>
 						</div>
-						<img class="workShot" src="img/work/kvm-it.webp" width="820" height="530" loading="lazy" decoding="async" alt="kvm-it console displaying the boot menu of a simulated target">
-						<p>I use an ESP32-S3 as a USB keyboard and mouse, and an HDMI capture card to see the target from its boot menu onward. The adapter can carry an iPXE script pointing a workstation at its deployment server.</p>
+						<img class="workShot" src="img/work/kvm-it.webp" width="820" height="530" loading="lazy" decoding="async" alt="kvm-it 0.8.0 showing a simulated PC’s boot menu">
+						<p>An ESP32-S3 acts as a USB keyboard and mouse. HDMI capture gives me a view of the boot menu. The adapter can carry an iPXE script pointing to a deployment server.</p>
 						<ul class="featurePoints">
-							<li>Verified the boot partition write on a physical adapter and checked that it kept its pairing.</li>
-							<li>Booting a workstation from that updated drive is still a field check.</li>
+							<li>I verified the iPXE partition on a physical adapter and confirmed the update preserved its pairing.</li>
+							<li>I still need to test booting a workstation from that drive.</li>
 						</ul>
 						<div class="projectFoot"><span class="projectLang">Rust &middot; ESP32-S3 firmware &middot; iPXE</span><a href="https://github.com/spilloid/kvm-it/releases/tag/v0.8.2" target="_blank" rel="noopener" aria-label="kvm-it v0.8.2 release notes">Release notes</a></div>
 					</article>
@@ -162,87 +194,87 @@
 							<span class="appIcon lg"><img src="img/apps/flyw8t.png" alt="" width="56" height="56"></span>
 							<div>
 								<h4 class="projectName"><a href="https://spilloid.github.io/flyw8t/" target="_blank" rel="noopener">flyw8t</a></h4>
-								<p class="featureTag">Remote management with a record of each job</p>
+								<p class="featureTag">Did that remote job actually finish?</p>
 							</div>
-							<span class="statusPill s-pre">Pre-release &middot; v0.2.0</span>
+							<span class="statusPill s-pre">Prerelease &middot; v0.4.0</span>
 						</div>
-						<img class="workShot" src="img/work/flyw8t.webp" width="820" height="480" loading="lazy" decoding="async" alt="Device list showing connection state and resource usage for demo Windows PCs">
-						<p>A self-hosted RMM written in Rust. From a Windows device page, a technician can follow the agent&rsquo;s connection history, see who ran a job, and open its result. Jobs whose outcome is unknown keep that status.</p>
+						<img class="workShot" src="img/work/flyw8t.webp" width="820" height="480" loading="lazy" decoding="async" alt="flyw8t 0.1.7 showing live and last-known status for four demo Windows PCs">
+						<p>This self-hosted RMM shows who ran a job, when the Windows agent last checked in, and what it reported. If the PC disconnects before confirming the result, flyw8t leaves the outcome marked unknown.</p>
 						<ul class="featurePoints">
-							<li>A durable job journal handles duplicate deliveries and agent restarts.</li>
-							<li>Site enrollment supports silent rollout through Intune or Group Policy.</li>
+							<li>A persistent job journal prevents duplicate runs after retries or restarts.</li>
+							<li>Technicians can enroll PCs silently by site through Intune or Group Policy.</li>
 						</ul>
-						<div class="projectFoot"><span class="projectLang">Rust &middot; Leptos &middot; PostgreSQL &middot; WebRTC</span><a href="https://github.com/spilloid/flyw8t/releases/tag/v0.2.0" target="_blank" rel="noopener" aria-label="flyw8t v0.2.0 release notes">Release notes</a></div>
+						<div class="projectFoot"><span class="projectLang">Rust &middot; Leptos &middot; PostgreSQL &middot; WebRTC</span><a href="https://github.com/spilloid/flyw8t/releases/tag/v0.4.0" target="_blank" rel="noopener" aria-label="flyw8t v0.4.0 release notes">Release notes</a></div>
 					</article>
 				</div>
 
 				<div class="portfolioGroup">
-					<h3 class="groupHeading">Spillers Technology products <span>&middot; ops &amp; support software</span></h3>
-					<a class="portfolioDoor" href="https://spillerstech.us" target="_blank" rel="noopener"><strong>Spillers Technology</strong> is where these ship: downloads, release history, support, and custom work. <i data-feather="arrow-up-right"></i></a>
+					<h3 class="groupHeading">Spillers Technology products</h3>
+					<a class="portfolioDoor" href="https://spillerstech.us" target="_blank" rel="noopener">Visit <strong>Spillers Technology</strong> for downloads, release notes, support, and custom work. <i data-feather="arrow-up-right"></i></a>
 					<div class="appGrid">
 						<a class="appCard" href="https://spillerstech.us/PartnerCenterBridge/" target="_blank" rel="noopener">
 							<span class="appIcon"><img src="img/apps/partnercenterbridge.png" alt="" width="40" height="40"></span>
-							<span class="appBody"><span class="appName">Partner Center Bridge <span class="statusPill s-pre">v0.10</span></span><span class="appDesc">A Windows workbench for Microsoft 365. Its beta audit runs 25 read-only tenant checks and exports the evidence.</span></span>
+							<span class="appBody"><span class="appName">Partner Center Bridge <span class="statusPill s-pre">v0.10.1</span></span><span class="appDesc">Manage Microsoft 365 access and onboarding from one Windows app. The beta audit runs 25 read-only tenant checks and exports the findings.</span></span>
 						</a>
 						<a class="appCard" href="https://spillerstech.us/ComFlow/" target="_blank" rel="noopener">
 							<span class="appIcon mono" style="--hue:280"><span>CF</span></span>
-							<span class="appBody"><span class="appName">ComFlow <span class="statusPill s-ok">v4.1</span></span><span class="appDesc">A SIP voicemail inbox that extracts the caller, callback number and request. A reviewer can send the message to AnchorDesk as a ticket.</span></span>
+							<span class="appBody"><span class="appName">ComFlow <span class="statusPill s-ok">v4.1.0</span></span><span class="appDesc">Turns SIP voicemail into a transcript with the caller’s details, callback number, and request. A reviewer can send it to AnchorDesk as a ticket.</span></span>
 						</a>
 						<a class="appCard" href="https://spillerstech.us/netviz/" target="_blank" rel="noopener">
 							<span class="appIcon"><img src="img/apps/netviz.png" alt="" width="40" height="40"></span>
-							<span class="appBody"><span class="appName">NetViz <span class="statusPill s-ok">v1.2.0</span></span><span class="appDesc">Maps devices by site. Each scanner has its own key, and AnchorDesk can import company assignments and observations with read-only access.</span></span>
+							<span class="appBody"><span class="appName">NetViz <span class="statusPill s-ok">v1.2.1</span></span><span class="appDesc">Maps devices by site and flags what changed since the last scan. Each scanner has its own key. AnchorDesk can import results with read-only access.</span></span>
 						</a>
 						<a class="appCard" href="https://spilloid.github.io/portGlass/" target="_blank" rel="noopener">
 							<span class="appIcon"><img src="img/apps/portglass.png" alt="" width="40" height="40"></span>
-							<span class="appBody"><span class="appName">PortGlass <span class="statusPill s-pre">v0.4</span></span><span class="appDesc">Open one device&rsquo;s web interface on a remote LAN in an isolated browser, without a VPN. Mutually pinned TLS 1.3.</span></span>
+							<span class="appBody"><span class="appName">PortGlass <span class="statusPill s-pre">v0.4.0</span></span><span class="appDesc">Open a single device’s web interface on a remote network in an isolated browser. The connection uses TLS 1.3 with mutual pinning and requires no VPN.</span></span>
 						</a>
 						<a class="appCard" href="https://spillerstech.us/RetroSpool/" target="_blank" rel="noopener">
 							<span class="appIcon mono" style="--hue:200"><span>RS</span></span>
-							<span class="appBody"><span class="appName">RetroSpool <span class="statusPill s-pre">v0.2</span></span><span class="appDesc">AS/400 spool files as PDFs over the web, with a multi-tenant operator console.</span></span>
+							<span class="appBody"><span class="appName">RetroSpool <span class="statusPill s-pre">v0.3.1 · JAR</span></span><span class="appDesc">Converts AS/400 spool files into PDFs directly from the output queue. Operators can manage multiple tenants from a browser.</span></span>
 						</a>
 						<a class="appCard" href="https://spillerstech.us/OpsQuest/" target="_blank" rel="noopener">
 							<span class="appIcon mono" style="--hue:140"><span>OQ</span></span>
-							<span class="appBody"><span class="appName">OpsQuest <span class="statusPill s-pre">v0.1</span></span><span class="appDesc">A help-desk training game: the IT support simulator you&rsquo;d actually want to play. Android release.</span></span>
+							<span class="appBody"><span class="appName">OpsQuest <span class="statusPill s-pre">v0.1.0 · APK</span></span><span class="appDesc">Practice handling a frustrated caller or verifying someone’s identity before a password reset. This Android game scores both troubleshooting and communication.</span></span>
 						</a>
 					</div>
 				</div>
 
 				<div class="portfolioGroup">
-					<h3 class="groupHeading">Personal projects <span>&middot; my own tools, under my own name</span></h3>
+					<h3 class="groupHeading">Personal projects</h3>
 					<div class="appGrid">
 						<a class="appCard" href="https://spilloid.github.io/tuldMi/" target="_blank" rel="noopener">
 							<span class="appIcon"><img src="img/apps/tuldmi.png" alt="" width="40" height="40"></span>
-							<span class="appBody"><span class="appName">tuldMi <span class="statusPill s-pre">v0.6.0</span></span><span class="appDesc">Search recorded speech transcribed locally with Vulkan on Windows or Metal on Apple Silicon. Server processing is opt-in. The Mac build is a preview.</span></span>
+							<span class="appBody"><span class="appName">tuldMi <span class="statusPill s-pre">v0.6.0</span></span><span class="appDesc">Search a transcript and play back the matching audio. Transcription runs locally with Vulkan on Windows or Metal on Apple Silicon. Server processing is opt-in. The Mac build is a preview.</span></span>
 						</a>
 						<a class="appCard" href="https://spilloid.github.io/rsRewind/" target="_blank" rel="noopener">
 							<span class="appIcon"><img src="img/apps/rsrewind.png" alt="" width="40" height="40"></span>
-							<span class="appBody"><span class="appName">rsRewind <span class="statusPill s-pre">v0.2.0 prerelease</span></span><span class="appDesc">Search and rewind what was on your screen, with on-device OCR. Windows, macOS and KDE Plasma; history isn&rsquo;t encrypted at rest yet.</span></span>
+							<span class="appBody"><span class="appName">rsRewind <span class="statusPill s-pre">v0.2.2 · Prerelease</span></span><span class="appDesc">Search for text you saw on screen and rewind to when it appeared. OCR runs locally on Windows, macOS, and Linux with KDE Plasma. <strong>History is not encrypted at rest.</strong></span></span>
 						</a>
 						<a class="appCard" href="https://spilloid.github.io/minute2win/" target="_blank" rel="noopener">
 							<span class="appIcon"><img src="img/apps/minute2win.png" alt="" width="40" height="40"></span>
-							<span class="appBody"><span class="appName">minute2win <span class="statusPill s-pre">v0.6.0 · Public trial</span></span><span class="appDesc">Arm a PC for imaging from the console or MCP, with per-image permissions and a live deployment log. <strong>The next network boot erases the selected internal disk.</strong></span></span>
+							<span class="appBody"><span class="appName">minute2win <span class="statusPill s-pre">v0.6.1 · Public trial</span></span><span class="appDesc">Choose a Windows image from the console or through MCP and follow the deployment live. Permissions apply per image. <strong>The next network boot erases the selected internal disk.</strong></span></span>
 						</a>
 					</div>
-					<p class="alsoLine">Security reports for any of these: <a href="mailto:jdspille@gmail.com">jdspille@gmail.com</a>. Personal projects are supported on a best-effort basis; one publisher identity signs both company and personal binaries.</p>
+					<p class="alsoLine">Report security issues to <a href="mailto:jdspille@gmail.com">jdspille@gmail.com</a>. I support personal projects as time allows and sign both personal and company builds with the same publisher identity.</p>
 				</div>
 
 				<div class="portfolioGroup">
-					<h3 class="groupHeading">AI &amp; agent engineering <span>&middot; building with, and for, agents</span></h3>
+					<h3 class="groupHeading">AI and agent projects</h3>
 					<div class="appGrid">
 						<a class="appCard" href="https://spilloid.github.io/player-2/" target="_blank" rel="noopener">
 							<span class="appIcon mono" style="--hue:30"><span>P2</span></span>
-							<span class="appBody"><span class="appName">player-2 <span class="statusPill s-proto">v0.2.1</span></span><span class="appDesc">An embodied AI teammate that sees the screen and plays through a virtual controller: no game APIs or memory reading.</span></span>
+							<span class="appBody"><span class="appName">player-2 <span class="statusPill s-proto">v0.2.1</span></span><span class="appDesc">An AI teammate that watches the screen and uses a virtual controller. It plays without game APIs or access to game memory.</span></span>
 						</a>
 						<a class="appCard" href="https://spillerstech.us/Corporate-Simulator/" target="_blank" rel="noopener">
 							<span class="appIcon mono" style="--hue:330"><span>CS</span></span>
-							<span class="appBody"><span class="appName">Corporate-Simulator <span class="statusPill s-pre">v0.3.0</span></span><span class="appDesc">Replay a board meeting, or start one by drafting a motion and committing the founder&rsquo;s position to Git.</span></span>
+							<span class="appBody"><span class="appName">Corporate-Simulator <span class="statusPill s-pre">v0.3.1</span></span><span class="appDesc">Replay a recorded board debate and vote in an animated office. Start a new meeting by committing a motion and the founder’s position to Git.</span></span>
 						</a>
 					</div>
 				</div>
 
 				<div class="portfolioGroup lab">
-					<h3 class="groupHeading">Engineering lab <span>&middot; games, prototypes, and curiosities</span></h3>
-					<p class="hoverHint">Hover a card for the punchline.</p>
+					<h3 class="groupHeading">Engineering lab <span>&middot; games, experiments, and dad jokes</span></h3>
+					<p class="hoverHint">Hover over a card for the punchline.</p>
 					<div class="projectGrid labGrid">
 
 						<div class="projectCardWrapper">
@@ -250,12 +282,12 @@
 								<div class="projectCardFront">
 									<div class="projectLang">C++17 · SDL2 · WebAssembly</div>
 									<h4 class="projectName">Twove</h4>
-									<p>The CS degree flex: a C++17 engine where every entity is a Sprite and every behavior a Visitor. Two virtual calls per sprite per frame, zero dynamic_cast, playable in the browser.</p>
+									<p>A C++ engine for desktop and browser games. Each entity is a Sprite, each behavior a Visitor. Double dispatch takes two virtual calls per sprite per frame, with no dynamic_cast.</p>
 									<span class="projectLink"><i data-feather="external-link"></i> spilloid.github.io/Twove</span>
 								</div>
 								<div class="projectCardBack" aria-hidden="true">
-									<p class="jokeSetup">Why did the game engine refuse therapy?</p>
-									<p class="jokePunchline">It already had double dispatch figured out.</p>
+									<p class="jokeSetup">Why did the sprite get two phone calls?</p>
+									<p class="jokePunchline">Double dispatch.</p>
 								</div>
 							</a>
 						</div>
@@ -265,7 +297,7 @@
 								<div class="projectCardFront">
 									<div class="projectLang">TypeScript · Node.js · Phaser</div>
 									<h4 class="projectName">pool_sim</h4>
-									<p>Coefficient-driven billiards physics: drag-to-shoot, cushions, pockets, solids-and-stripes turns, and a simple AI opponent.</p>
+									<p>Drag to shoot against a simple AI. I modeled ball collisions, cushion rebounds, and friction, then added rules for taking turns with solids and stripes.</p>
 									<span class="projectLink"><i data-feather="external-link"></i> spilloid.github.io/pool_sim</span>
 								</div>
 								<div class="projectCardBack" aria-hidden="true">
@@ -280,7 +312,7 @@
 								<div class="projectCardFront">
 									<div class="projectLang">JavaScript · Three.js · BSD-2</div>
 									<h4 class="projectName">SpillerMug</h4>
-									<p>A coffee-powered momentum runner: a procedural 3D punk mug in charm-covered clogs. Tricks, rails, and no build step.</p>
+									<p>Grind rails and pull tricks as a punk coffee mug in charm-covered clogs. I generate the 3D mug in code. No build step required.</p>
 									<span class="projectLink"><i data-feather="external-link"></i> spillerstech.us/SpillerMug</span>
 								</div>
 								<div class="projectCardBack" aria-hidden="true">
@@ -295,11 +327,11 @@
 								<div class="projectCardFront">
 									<div class="projectLang">ESP8266 · Node · React · MySQL · MIT</div>
 									<h4 class="projectName">Deciwatcher</h4>
-									<p>Ambient-noise mapping for shared spaces from a 2019 IUPUI senior capstone, with the frontend modernized in 2026. A LAN-only prototype.</p>
+									<p>Which corner of the library is quietest? My 2019 IUPUI capstone maps noise levels with sensors on a local network. I updated the web interface in 2026.</p>
 									<span class="projectLink"><i data-feather="external-link"></i> spilloid.github.io/Deciwatcher</span>
 								</div>
 								<div class="projectCardBack" aria-hidden="true">
-									<p class="jokeSetup">What do you call a noise surveillance system?</p>
+									<p class="jokeSetup">What do you call a good noise meter?</p>
 									<p class="jokePunchline">A sound investment.</p>
 								</div>
 							</a>
@@ -310,12 +342,12 @@
 								<div class="projectCardFront">
 									<div class="projectLang">Python · Flask · Docker · MIT</div>
 									<h4 class="projectName">JokeBot</h4>
-									<p>Because someone had to containerize dad jokes: a tiny, RESTful Flask API, Dockerized.</p>
+									<p>A small Flask API that serves random dad jokes as JSON. Someone had to containerize them.</p>
 									<span class="projectLink"><i data-feather="external-link"></i> spilloid.github.io/JokeBot</span>
 								</div>
 								<div class="projectCardBack" aria-hidden="true">
-									<p class="jokeSetup">Why was the joke API never lonely?</p>
-									<p class="jokePunchline">It always had great delivery.</p>
+									<p class="jokeSetup">What happens when the joke API goes down?</p>
+									<p class="jokePunchline">Nobody gets it.</p>
 								</div>
 							</a>
 						</div>
@@ -325,12 +357,12 @@
 								<div class="projectCardFront">
 									<div class="projectLang">HTML · CSS · Canvas</div>
 									<h4 class="projectName">spilloid.github.io</h4>
-									<p>This page: hand-built HTML and CSS with a canvas campfire and no frameworks.</p>
+									<p>I wrote the HTML and CSS by hand. A little JavaScript keeps the campfire going.</p>
 									<span class="projectLink"><i data-feather="github"></i> spilloid/spilloid.github.io</span>
 								</div>
 								<div class="projectCardBack" aria-hidden="true">
-									<p class="jokeSetup">Why did the resume site refuse a template?</p>
-									<p class="jokePunchline">It had too much character.</p>
+									<p class="jokeSetup">Why did the campfire get a job in web development?</p>
+									<p class="jokePunchline">It had plenty of experience with logs.</p>
 								</div>
 							</a>
 						</div>
@@ -339,77 +371,46 @@
 			</div>
 		</section>
 
-		<!-- ── Professional systems ───────────────────────────── -->
-		<section id="systems" aria-labelledby="systems-title">
-			<div class="sectionTitle"><h2 id="systems-title">Professional Systems</h2></div>
-			<div class="sectionContent">
-				<h3 class="groupHeading">Moser Consulting <span>Service Desk Technician &middot; Aug 2026 &ndash; present</span></h3>
-				<p class="lead">I follow a ticket from the first call to the last time entry. I look for places where people retype details, switch apps or wait on a handoff. Those minutes add up across a whole team.</p>
-
-				<div class="caseGrid">
-					<article class="caseStudy">
-						<span class="caseTag">Jira &middot; Microsoft 365</span>
-						<h4>MCP tools for line-of-business apps</h4>
-						<p>I build Model Context Protocol (MCP) tools for Jira time tracking and Microsoft 365 administration. When I&rsquo;m working through a ticket with an AI assistant, I can log time against the Jira issue without leaving the conversation.</p>
-						<p>I start with the app&rsquo;s native features, connect systems through web APIs and use Playwright for steps that only exist in the browser.</p>
-					</article>
-					<article class="caseStudy">
-						<span class="caseTag">Network discovery &middot; Remote access</span>
-						<h4>Finding the right device remotely</h4>
-						<p>A caller might know the printer as &ldquo;the one by the front desk.&rdquo; I build network discovery and remote access tools so a technician can find the device and troubleshoot it from the service desk.</p>
-					</article>
-					<article class="caseStudy">
-						<span class="caseTag">Intune &middot; BitLocker</span>
-						<h4>Getting a new PC ready for handoff</h4>
-						<p>I automate workstation setup and printer deployment. If a device fails a compliance check, I work through Intune policies, BitLocker and endpoint protection to find what&rsquo;s blocking it.</p>
-					</article>
-				</div>
-				<h3 class="groupHeading">How I work with a team</h3>
-				<p>I do my best work when I can help set priorities and lead a change from the first conversation through rollout. Then I want to know whether we can resolve more tickets without creating extra work for the next person.</p>
-				<p>I like working in the office. Some of my favorite moments start with a coworker pulling up a chair and asking, &ldquo;How&rsquo;d you do that?&rdquo; I like being on both sides of that question. We spend a lot of our lives at work, and the friendships we build matter to me as much as what we teach each other.</p>
-			</div>
-		</section>
-
 		<!-- ── How I ship ───────────────────────────────────── -->
 		<section id="build" aria-labelledby="build-title">
-			<div class="sectionTitle"><h2 id="build-title">How I Ship</h2></div>
+			<div class="sectionTitle"><h2 id="build-title">How I ship</h2></div>
 			<div class="sectionContent">
-				<p class="lead">How I review, test and release my open-source projects.</p>
+				<p class="lead">I test the fix against the original bug and check the release from the same download link everyone else gets.</p>
 
 				<div class="buildGrid">
 					<div class="buildCard">
 						<i data-feather="shield"></i>
-						<h3>Signed, verified releases</h3>
-						<p>Authenticode-signed, timestamped Windows builds with SHA-256 checksums. Each release is downloaded again and checked before it&rsquo;s marked Latest.</p>
+						<h3>Signed Windows releases</h3>
+						<p>I sign and timestamp builds with Authenticode, publish SHA-256 checksums, and verify a fresh download before marking the release as Latest.</p>
 					</div>
 					<div class="buildCard">
 						<i data-feather="users"></i>
-						<h3>Cross-model review</h3>
-						<p>Every non-trivial change is reviewed adversarially by a second AI model family. Findings are logged, adjudicated, and fixed before release.</p>
+						<h3>Cross-model code review</h3>
+						<p>For substantial changes, I ask a second AI model from a different family to look for ways the code could fail. I review the findings and fix the issues I confirm.</p>
 					</div>
 					<div class="buildCard">
 						<i data-feather="check-circle"></i>
-						<h3>Tests that prove themselves</h3>
-						<p>Regression tests are mutation-checked: each one is shown to fail on the old code before it&rsquo;s trusted to guard the fix.</p>
+						<h3>Regression tests</h3>
+						<p>Before I trust a regression test, I make sure it fails on the old code and passes with the fix.</p>
 					</div>
 					<div class="buildCard">
 						<i data-feather="cpu"></i>
-						<h3>Agent-ready, with limits</h3>
-						<p>MCP servers that let AI agents work tickets, voicemail and tenants, with scoped credentials and a human approval queue where it matters.</p>
+						<h3>Human approval</h3>
+						<p>My MCP servers use scoped credentials for tickets, voicemail, and tenant administration. Actions that require approval go to a human reviewer.</p>
 					</div>
 					<div class="buildCard">
 						<i data-feather="flag"></i>
-						<h3>Honest maturity</h3>
-						<p>Every release says what isn&rsquo;t verified. Builds stay prereleases until they&rsquo;ve run on real hardware, and the docs say so.</p>
+						<h3>Hardware testing</h3>
+						<p>I keep hardware builds in prerelease until I’ve tried them on a physical device. Release notes spell out what still needs testing.</p>
 					</div>
 					<div class="buildCard">
 						<i data-feather="git-branch"></i>
-						<h3>Decisions on record</h3>
-						<p>A decision log and a review board decide what gets built, with dated, falsifiable predictions checked against what actually happened.</p>
+						<h3>Decision reviews</h3>
+						<p>I use a decision log to track what the review board chooses to build and why. I record the expected outcome and a date to check it against the results.</p>
 					</div>
 				</div>
 
-				<p class="noteCallout"><strong>Where my builds run</strong> &middot; I run GitHub Actions on my own Kubernetes cluster. Spillers Technology projects and my homelab have separate runner pools. Each job gets a fresh runner, and both pools scale to zero when idle. I manage the cluster configuration in Git and deploy changes with Flux.</p>
+				<p class="noteCallout"><strong>Build infrastructure</strong> &middot; I run GitHub Actions on my own Kubernetes cluster. Spillers Technology and my homelab use separate runner pools. Each job gets a fresh runner. Both pools scale to zero when idle. Flux deploys configuration changes from Git.</p>
 			</div>
 		</section>
 
@@ -419,60 +420,59 @@
 			<div class="sectionContent">
 				<article>
 					<h3>Service Desk Technician <span class="atCompany">Moser Consulting</span></h3>
-					<p class="subDetails">Aug 2026 &ndash; Present &middot; Indianapolis, Indiana</p>
-					<p>I handle escalations for multiple clients and build <a href="#systems">internal tools</a> in Rust, Python and PowerShell.</p>
+					<p class="subDetails">Aug 2026 &ndash; present &middot; Indianapolis, IN</p>
+					<p>I handle Tier 2 and Tier 3 escalations across Windows, macOS, Microsoft 365, and client networks.</p>
 					<ul class="roleBullets">
-						<li>Provide Tier 2/3 support for Windows, macOS, Microsoft 365 and networking.</li>
-						<li>Manage access in Entra ID and Active Directory, resolve licensing issues and remediate endpoint security and compliance failures.</li>
-						<li>Work with engineers to turn recurring incidents into automation and document the fixes for other technicians.</li>
+						<li>Build <a href="#systems">internal tools</a> in Rust, Python, and PowerShell, including MCP integrations for client applications and Microsoft 365 administration.</li>
+						<li>Manage access in Entra ID and Active Directory, resolve licensing problems, and bring endpoints back into compliance.</li>
+						<li>Work with engineers to automate recurring fixes and document them for the rest of the desk.</li>
 					</ul>
 				</article>
 				<article>
 					<h3>Help Desk Support Specialist <span class="atCompany">One View, Inc.</span></h3>
-					<p class="subDetails">Dec 2025 &ndash; 2026 &middot; Indianapolis, Hybrid</p>
-					<p>Supported dealership document processing from the scan station through production.</p>
+					<p class="subDetails">Dec 2025 &ndash; Aug 2026 &middot; Indianapolis, IN &middot; Hybrid</p>
+					<p>I supported document processing for auto dealerships, from scan stations through production.</p>
 					<ul class="roleBullets">
-						<li>Increased document throughput roughly 60&times; with a Python tool that split files in a single pass and preserved the originals.</li>
-						<li>Built dashboards and data checks to flag missing feeds and accounts that stopped scanning.</li>
-						<li>Automated workstation setup, scanner configuration and decommissioning.</li>
+						<li>Increased document throughput by roughly 60&times; with a Python tool that split files in one pass and preserved the originals.</li>
+						<li>Built dashboards and checks that flagged missing data feeds and accounts that stopped sending scans.</li>
+						<li>Automated workstation setup, scanner configuration, and equipment decommissioning.</li>
 					</ul>
 				</article>
 				<article>
 					<h3>Technical Support Specialist II <span class="atCompany">Resultant</span></h3>
 					<p class="subDetails">Oct 2023 &ndash; May 2025 &middot; Remote</p>
-					<p>Tier 2 technical support at a data &amp; technology consulting firm serving public-sector and enterprise clients.</p>
+					<p>I provided Tier 2 support for public-sector and enterprise clients.</p>
 					<ul class="roleBullets">
-						<li>Diagnosed and resolved complex software and infrastructure issues.</li>
-						<li>Managed escalation workflows and drove systemic defects to resolution with engineering.</li>
-						<li>Improved the knowledge base to cut repeat ticket volume.</li>
+						<li>Investigated software and infrastructure failures and worked with engineers to resolve recurring defects.</li>
+						<li>Documented fixes in the knowledge base so other technicians could handle similar cases.</li>
 					</ul>
 				</article>
 				<article>
 					<h3>DevOps Support Technician III <span class="atCompany">RPM Technologies</span></h3>
-					<p class="subDetails">Mar 2021 &ndash; Oct 2023 &middot; Indianapolis &middot; Promoted from Tier 2</p>
-					<p>Architected DevOps automation for a managed IT service desk supporting 2,000+ endpoints across cloud, on-prem, and hybrid environments.</p>
+					<p class="subDetails">Mar 2021 &ndash; Oct 2023 &middot; Indianapolis, IN</p>
+					<p>I built automation for a service desk supporting 2,000+ endpoints across cloud, on-premises, and hybrid environments.</p>
 					<ul class="roleBullets">
-						<li>Built dashboarding and alerting that maximized technician throughput.</li>
-						<li>Introduced pre-production error catching, reducing incidents that reached clients.</li>
-						<li>Promoted from Tier 2 to Tier 3 DevOps within 18 months.</li>
+						<li>Wrote PowerShell and Bash deployment scripts with checks that caught errors before they reached clients.</li>
+						<li>Built dashboards and alerts to help technicians spot service interruptions sooner.</li>
+						<li>Earned a promotion from Tier 2 support to Tier 3 DevOps within 18 months.</li>
 					</ul>
 				</article>
 				<article>
 					<h3>Full Stack Software Developer <span class="atCompany">School of Science, IUPUI</span></h3>
-					<p class="subDetails">Jan 2018 &ndash; Jul 2019</p>
-					<p>Built and maintained internal web tools used by ~100 department members across varying roles.</p>
+					<p class="subDetails">Jan 2018 &ndash; Jul 2019 &middot; Indianapolis, IN</p>
+					<p>I replaced paper workflows with internal web tools used by about 100 people in the School of Science.</p>
 					<ul class="roleBullets">
-						<li>Delivered the initial system in HTML5/CSS/PHP/JS/MySQL.</li>
-						<li>Led migration to a React/Express/MySQL stack for maintainability and scale.</li>
+						<li>Built the first version in PHP, MySQL, JavaScript, HTML, and CSS.</li>
+						<li>Led the migration to React and Express with MySQL.</li>
 					</ul>
 				</article>
 				<article>
-					<h3>Teacher's Assistant <span class="atCompany">IUPUI</span></h3>
-					<p class="subDetails">Aug 2017 &ndash; Dec 2018</p>
-					<p>Facilitated PLTL recitations for 30 CS students.</p>
+					<h3>Teaching Assistant <span class="atCompany">IUPUI</span></h3>
+					<p class="subDetails">Aug 2017 &ndash; Dec 2018 &middot; Indianapolis, IN</p>
+					<p>I ran a Peer-Led Team Learning group for 30 computer science students.</p>
 					<ul class="roleBullets">
-						<li>Diagnosed student bugs under time pressure.</li>
-						<li>Guided learners to the root cause without giving away the answer &mdash; building instincts, not dependency.</li>
+						<li>Guided students through debugging by asking where the program first behaved differently than they expected.</li>
+						<li>Helped them explain why a fix worked so they could apply the same reasoning to the next problem.</li>
 					</ul>
 				</article>
 			</div>
@@ -482,42 +482,41 @@
 		<section id="skills" aria-labelledby="skills-title">
 			<div class="sectionTitle"><h2 id="skills-title">Skills</h2></div>
 			<div class="sectionContent">
-				<p class="lead">Languages, platforms, and practices I use.</p>
 				<div class="skillGroups">
 					<div class="skillGroup">
-						<h3>Support Engineering &amp; Operations</h3>
+						<h3>Automation and internal tools</h3>
 						<ul class="skillTags">
-							<li>Technical Support</li><li>Escalation Handling</li><li>Workflow Triage</li><li>Scan-Station Support</li><li>Runbooks</li><li>Endpoint Provisioning</li><li>Documentation</li>
+							<li>Python</li><li>PowerShell</li><li>Rust</li><li>Go</li><li>TypeScript</li><li>C#</li><li>Java</li><li>Bash</li><li>Playwright</li><li>.NET / WinForms</li><li>CLI and desktop tools</li>
 						</ul>
 					</div>
 					<div class="skillGroup">
-						<h3>Automation &amp; Internal Tools</h3>
+						<h3>Applications and integrations</h3>
 						<ul class="skillTags">
-							<li>Python</li><li>PowerShell</li><li>Go</li><li>Rust</li><li>C#</li><li>Java</li><li>TypeScript</li><li>.NET / WinForms</li><li>Playwright</li><li>Browser Automation</li><li>CLI Tools</li><li>Desktop Utilities</li>
+							<li>REST APIs</li><li>Microsoft Graph</li><li>Partner Center API</li><li>Jira</li><li>PBX and SIP</li><li>CRM integrations</li><li>React</li><li>Node.js</li><li>Fastify</li><li>Prisma</li><li>ASP.NET Core</li><li>Spring Boot</li>
 						</ul>
 					</div>
 					<div class="skillGroup">
-						<h3>Product Engineering</h3>
+						<h3>AI and developer tools</h3>
 						<ul class="skillTags">
-							<li>React</li><li>Node.js</li><li>Fastify</li><li>Prisma</li><li>ASP.NET Core</li><li>Spring Boot</li><li>REST APIs</li><li>SIP / Voicemail Workflows</li><li>Release Engineering</li>
+							<li>MCP servers</li><li>Claude Code</li><li>AI-assisted code review</li><li>Scoped credentials</li><li>Human approval workflows</li><li>Regression testing</li>
 						</ul>
 					</div>
 					<div class="skillGroup">
-						<h3>Data &amp; Observability</h3>
+						<h3>Infrastructure and releases</h3>
 						<ul class="skillTags">
-							<li>PostgreSQL</li><li>DuckDB</li><li>dbt</li><li>Grafana</li><li>Dashboards</li><li>Support Metrics</li><li>Reporting Pipelines</li><li>KPI Tracking</li>
+							<li>Kubernetes</li><li>Docker</li><li>GitHub Actions</li><li>Flux</li><li>Azure</li><li>Proxmox</li><li>Code signing</li><li>Release engineering</li>
 						</ul>
 					</div>
 					<div class="skillGroup">
-						<h3>Infrastructure &amp; Systems</h3>
+						<h3>Service desk and endpoint management</h3>
 						<ul class="skillTags">
-							<li>Windows</li><li>macOS</li><li>Linux</li><li>Microsoft 365</li><li>Entra ID</li><li>Active Directory</li><li>Intune</li><li>BitLocker</li><li>Endpoint Security</li><li>Identity &amp; Access</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>Flux</li><li>Azure</li><li>Microsoft Graph</li><li>Partner Center API</li><li>Code Signing</li><li>RMM</li><li>Monitoring</li><li>Networking</li><li>Proxmox</li><li>Homelab</li>
+							<li>Windows</li><li>macOS</li><li>Linux</li><li>Microsoft 365</li><li>Entra ID</li><li>Active Directory</li><li>Intune</li><li>BitLocker</li><li>Endpoint security</li><li>RMM</li><li>Networking</li><li>Provisioning</li><li>Escalations</li><li>Runbooks</li>
 						</ul>
 					</div>
 					<div class="skillGroup">
-						<h3>AI-Assisted Engineering &amp; Agents</h3>
+						<h3>Data and monitoring</h3>
 						<ul class="skillTags">
-							<li>Claude Code</li><li>MCP Servers</li><li>Agent Guardrails</li><li>Human-in-the-Loop Design</li><li>Adversarial Code Review</li><li>AI Prototyping</li><li>Test Planning</li><li>Doc Generation</li><li>Workflow Design</li>
+							<li>PostgreSQL</li><li>MySQL</li><li>DuckDB</li><li>dbt</li><li>Grafana</li><li>Reporting pipelines</li><li>Service desk metrics</li>
 						</ul>
 					</div>
 				</div>
@@ -529,9 +528,9 @@
 			<div class="sectionTitle"><h2 id="education-title">Education</h2></div>
 			<div class="sectionContent">
 				<article>
-					<h3>Bachelor of Science, Computer Science</h3>
-					<p class="subDetails">Purdue School of Science, Indiana University-Purdue University, Indianapolis, IN</p>
-					<p class="subDetails">Minor in Mathematics | Honors | GPA 3.8</p>
+					<h3>Bachelor of Science in Computer Science</h3>
+					<p class="subDetails">Purdue School of Science &middot; Indiana University–Purdue University Indianapolis (IUPUI)</p>
+					<p class="subDetails">Mathematics minor &middot; Honors &middot; 3.8 GPA</p>
 				</article>
 			</div>
 		</section>
@@ -539,8 +538,8 @@
 	</main>
 
 	<footer class="pageFoot">
-		<p>Hand-built, no frameworks. <a href="https://github.com/spilloid/spilloid.github.io" target="_blank" rel="noopener">Source on GitHub</a>.</p>
-		<p>This site uses session replay with inputs, emails, and numbers obscured. <a href="https://spillerstech.us/privacy.html" target="_blank" rel="noopener">Privacy notice</a>.</p>
+		<p>Built without a framework. <a href="https://github.com/spilloid/spilloid.github.io" target="_blank" rel="noopener">View the source on GitHub</a>.</p>
+		<p>This site uses session replay. It masks form inputs, email addresses, and numbers. <a href="https://spillerstech.us/privacy.html" target="_blank" rel="noopener">Privacy notice</a>.</p>
 	</footer>
 </div>
 <script>
