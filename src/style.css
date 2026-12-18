@@ -430,30 +430,7 @@ article:last-child { margin-bottom: 8px; }
 	margin: 0 0 16px;
 }
 
-.noteCallout.slim {
-	margin-top: 14px;
-	padding: 10px 14px;
-	font-size: 0.82em;
-}
-
-/* ── Lane note ─────────────────────────────────────────── */
-.laneNote {
-	display: flex;
-	align-items: center;
-	gap: 7px;
-	font-size: 0.82em;
-	font-style: italic;
-	color: var(--ink-3);
-	margin-bottom: 16px;
-	line-height: 1.45;
-}
-
-.laneNote svg {
-	width: 13px;
-	height: 13px;
-	color: var(--accent);
-	flex-shrink: 0;
-}
+.noteCallout strong { color: var(--ink); font-weight: 700; }
 
 .portfolioDoor {
 	display: block;
@@ -510,93 +487,56 @@ article:last-child { margin-bottom: 8px; }
 .legend .statusPill { margin-left: 8px; }
 .legend .statusPill:first-child { margin-left: 0; }
 
-/* ── Lane A: case-study cards ──────────────────────────── */
+/* ── Professional systems ─────────────────────────────── */
 .caseGrid {
 	display: grid;
-	grid-template-columns: repeat(2, 1fr);
+	grid-template-columns: repeat(2, minmax(0, 1fr));
 	gap: 12px;
 	margin-bottom: 22px;
 }
 
-.caseStudy {
-	display: flex;
-	flex-direction: column;
+.caseGrid > .caseStudy {
+	margin: 0;
 	background: var(--card);
 	border: 1px solid var(--card-edge);
-	border-left: 3px solid var(--accent);
 	border-radius: var(--radius);
-	padding: 15px 16px;
-	transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
+	padding: 16px 18px;
 }
 
-.caseStudy:hover {
-	background: var(--card-hover);
-	border-left-color: var(--accent-2);
-	box-shadow: 0 8px 24px -10px rgba(255, 84, 6, 0.30);
-}
-
-.caseTop {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 8px;
-	margin-bottom: 7px;
+.caseStudy:first-child {
+	grid-column: 1 / -1;
+	background: linear-gradient(110deg, var(--accent-soft), transparent), var(--card);
+	border-color: var(--accent-line);
 }
 
 .caseTag {
-	font-size: 0.7em;
-	text-transform: uppercase;
-	letter-spacing: 0.05em;
-	color: var(--accent);
-	font-weight: 700;
-}
-
-.csBadge {
-	font-size: 0.62em;
+	display: block;
+	font-size: 0.72em;
 	text-transform: uppercase;
 	letter-spacing: 0.06em;
-	color: var(--ink-3);
-	border: 1px solid var(--panel-edge);
-	border-radius: 999px;
-	padding: 3px 9px;
-	white-space: nowrap;
+	color: var(--accent-2);
+	font-weight: 700;
+	margin-bottom: 7px;
 }
 
-.caseStudy h3 {
+.caseStudy h4 {
+	text-wrap: balance;
 	font-family: var(--serif);
 	font-weight: 700;
 	font-size: 1.25em;
-	color: var(--ink);
-	margin-bottom: 5px;
+	margin-bottom: 6px;
 	line-height: 1.15;
 }
 
+.caseStudy:first-child h4 { font-size: 1.5em; }
+
 .caseStudy p {
-	font-size: 0.83em;
-	color: var(--ink-3);
-	line-height: 1.5;
-	margin-bottom: 9px;
+	font-size: 0.9em;
+	line-height: 1.55;
+	margin: 0;
 }
 
-.caseFoot {
-	margin-top: auto;
-	padding-top: 9px;
-	border-top: 1px solid rgba(255, 255, 255, 0.06);
-	font-size: 0.74em;
-	color: var(--ink-4);
-	line-height: 1.4;
-}
-
-.caseRole {
-	display: inline-block;
-	color: var(--accent-2);
-	text-transform: uppercase;
-	letter-spacing: 0.04em;
-	font-size: 0.95em;
-	margin-right: 6px;
-}
-
-.caseRole:after { content: '\00B7'; margin-left: 7px; color: var(--ink-4); }
+.caseStudy p + p { margin-top: 10px; }
 
 /* ── Shipped software: portfolio groups ────────────────── */
 .portfolioGroup { margin-bottom: 30px; }
@@ -1115,7 +1055,7 @@ article:last-child { margin-bottom: 8px; }
 	html, body { background: #fff; color: #000; }
 	#campfire-bg, #ember-fg, .pageNav, .skipLink { display: none; }
 	#cv { width: 100%; box-shadow: none; background: #fff; }
-	.projectCard, .caseStudy, .buildCard, article { break-inside: avoid; }
+	.projectCard, .buildCard, article { break-inside: avoid; }
 	.sectionTitle h2 { position: static; }
 }
 
@@ -1143,7 +1083,7 @@ article:last-child { margin-bottom: 8px; }
 @media (prefers-reduced-motion: reduce) {
 	html { scroll-behavior: auto; }
 	.instaFade, .quickFade { animation: none !important; }
-	.projectCard, .buildCard, .caseStudy, .iconChip, .studioBadge { transition: none !important; }
+	.projectCard, .buildCard, .iconChip, .studioBadge { transition: none !important; }
 	.projectCard.compact { transform: none !important; }
 	.projectCardBack { display: none !important; }
 }

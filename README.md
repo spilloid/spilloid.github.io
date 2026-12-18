@@ -21,13 +21,13 @@ The page is organized to read as evidence, not a GitHub dump:
    then the engineering lab. Each card shows the app's icon in a shared tile
    (`img/apps/`; projects without a mark get a monogram) and its released version, so
    **update the version pills on release**.
-3. **How I Ship** — six engineering practices with evidence, and an honest note on title
-   vs. scope.
-4. **Experience** — Moser Consulting first (Service Desk Technician, Aug 2026–present),
-   emphasizing enterprise systems, software development, endpoint security and MCP
-   integrations, followed by earlier roles including One View.
-5. **Professional Systems** (Lane A) — sanitized case studies of employer-owned, private
-   internal tooling. No source links; descriptions only.
+3. **Professional Systems** — current service desk work at Moser Consulting, including
+   MCP integrations, remote troubleshooting and endpoint provisioning. Keep client
+   details and private source links out of these examples.
+4. **How I Ship** — six engineering practices and the Kubernetes infrastructure
+   that runs GitHub Actions for independent projects.
+5. **Experience** — Moser Consulting first (Service Desk Technician, Aug 2026–present),
+   followed by earlier roles, including document processing at One View.
 6. **Skills** — grouped by value (support, automation, product, data, infra, AI/agents).
 7. **Education.**
 
@@ -79,6 +79,6 @@ Or just open `docs/index.html` directly in a browser.
   `docs/Joseph_Spillers_Resume_Extended.pdf` is two pages. The short version focuses on
   recent roles, skills and education; the extended version adds earlier experience
   and projects.
-- Lane A descriptions are sanitized: no client names, dealer numbers, internal
-  hostnames, or anything that shouldn't be public.
+- Keep client names, dealer numbers, internal hostnames and other private details
+  out of the site.
 - The deployed version is a resume first and a code flex second.

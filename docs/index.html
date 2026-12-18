@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0805">
 <title>Joseph Spillers — Software Engineer, Internal Tools &amp; Platform</title>
-<meta name="description" content="Joseph Spillers builds software for support teams. Explore his work on service desks, Windows provisioning, printer deployment and remote management, with screenshots and release notes.">
+<meta name="description" content="Joseph Spillers builds internal tools for support teams, from MCP integrations for business apps to Windows provisioning, remote troubleshooting and deployment automation.">
 
 <meta property="og:title" content="Joseph Spillers — Software Engineer, Internal Tools & Platform">
 <meta property="og:description" content="A look inside the tools I build for support teams, from the first boot on a repair bench to the ticket that records the work.">
@@ -60,7 +60,7 @@
 		<div id="name">
 			<h1 class="quickFade delayOne">Joseph Spillers</h1>
 			<p class="roleLine quickFade delayOne">Software Engineer &middot; Internal Tools &amp; Platform</p>
-			<p class="heroTag quickFade delayTwo">I build the tools I want at a service desk and on a repair bench.</p>
+			<p class="heroTag quickFade delayTwo">I build tools for support teams. I start with the work they have to do twice.</p>
 			<ul class="proofStrip quickFade delayTwo" aria-label="At a glance">
 				<li><strong>Public</strong> source &amp; release notes</li>
 				<li><strong>Signed</strong>, verified Windows builds</li>
@@ -85,9 +85,9 @@
 
 	<nav class="pageNav quickFade delayThree" aria-label="Page sections">
 		<a href="#work">Work</a>
+		<a href="#systems">Professional systems</a>
 		<a href="#build">How I ship</a>
 		<a href="#experience">Experience</a>
-		<a href="#systems">Professional systems</a>
 		<a href="#skills">Skills</a>
 	</nav>
 
@@ -97,7 +97,7 @@
 		<section id="work" aria-labelledby="work-title">
 			<div class="sectionTitle"><h2 id="work-title">Work</h2></div>
 			<div class="sectionContent">
-				<p class="lead">At Moser Consulting I combine enterprise IT support with systems administration, software development, endpoint security and AI workflow automation. On my own time I build open-source software: products under <a href="https://spillerstech.us" target="_blank" rel="noopener">Spillers Technology</a>, and personal tools under my own name.</p>
+				<p class="lead">At Moser Consulting, I work on the service desk and <a href="#systems">build integrations for the apps we use every day</a>. The open-source projects below are my own, published through <a href="https://spillerstech.us" target="_blank" rel="noopener">Spillers Technology</a> and under my name.</p>
 				<p class="legend"><span class="statusPill s-ok">Released</span> 1.0 or later <span class="statusPill s-pre">Pre-1.0</span> works, still changing <span class="statusPill s-proto">Prototype</span> proving an idea</p>
 
 				<h3 class="groupHeading">Selected work <span>&middot; four that show the range</span></h3>
@@ -339,11 +339,42 @@
 			</div>
 		</section>
 
+		<!-- ── Professional systems ───────────────────────────── -->
+		<section id="systems" aria-labelledby="systems-title">
+			<div class="sectionTitle"><h2 id="systems-title">Professional Systems</h2></div>
+			<div class="sectionContent">
+				<h3 class="groupHeading">Moser Consulting <span>Service Desk Technician &middot; Aug 2026 &ndash; present</span></h3>
+				<p class="lead">I follow a ticket from the first call to the last time entry. I look for places where people retype details, switch apps or wait on a handoff. Those minutes add up across a whole team.</p>
+
+				<div class="caseGrid">
+					<article class="caseStudy">
+						<span class="caseTag">Jira &middot; Microsoft 365</span>
+						<h4>MCP tools for line-of-business apps</h4>
+						<p>I build Model Context Protocol (MCP) tools for Jira time tracking and Microsoft 365 administration. When I&rsquo;m working through a ticket with an AI assistant, I can log time against the Jira issue without leaving the conversation.</p>
+						<p>I start with the app&rsquo;s native features, connect systems through web APIs and use Playwright for steps that only exist in the browser.</p>
+					</article>
+					<article class="caseStudy">
+						<span class="caseTag">Network discovery &middot; Remote access</span>
+						<h4>Finding the right device remotely</h4>
+						<p>A caller might know the printer as &ldquo;the one by the front desk.&rdquo; I build network discovery and remote access tools so a technician can find the device and troubleshoot it from the service desk.</p>
+					</article>
+					<article class="caseStudy">
+						<span class="caseTag">Intune &middot; BitLocker</span>
+						<h4>Getting a new PC ready for handoff</h4>
+						<p>I automate workstation setup and printer deployment. If a device fails a compliance check, I work through Intune policies, BitLocker and endpoint protection to find what&rsquo;s blocking it.</p>
+					</article>
+				</div>
+				<h3 class="groupHeading">How I work with a team</h3>
+				<p>I do my best work when I can help set priorities and lead a change from the first conversation through rollout. Then I want to know whether we can resolve more tickets without creating extra work for the next person.</p>
+				<p>I like working in the office. Some of my favorite moments start with a coworker pulling up a chair and asking, &ldquo;How&rsquo;d you do that?&rdquo; I like being on both sides of that question. We spend a lot of our lives at work, and the friendships we build matter to me as much as what we teach each other.</p>
+			</div>
+		</section>
+
 		<!-- ── How I ship ───────────────────────────────────── -->
 		<section id="build" aria-labelledby="build-title">
 			<div class="sectionTitle"><h2 id="build-title">How I Ship</h2></div>
 			<div class="sectionContent">
-				<p class="lead">The habits that run through every project above, and that I bring to a team.</p>
+				<p class="lead">How I review, test and release my open-source projects.</p>
 
 				<div class="buildGrid">
 					<div class="buildCard">
@@ -378,7 +409,7 @@
 					</div>
 				</div>
 
-				<p class="noteCallout">My current title is Service Desk Technician at Moser Consulting. My work spans enterprise systems administration, full-stack software development, endpoint security and AI workflow automation: reusable tools and integrations that improve how support is delivered.</p>
+				<p class="noteCallout"><strong>Where my builds run</strong> &middot; I run GitHub Actions on my own Kubernetes cluster. Spillers Technology projects and my homelab have separate runner pools. Each job gets a fresh runner, and both pools scale to zero when idle. I manage the cluster configuration in Git and deploy changes with Flux.</p>
 			</div>
 		</section>
 
@@ -389,26 +420,21 @@
 				<article>
 					<h3>Service Desk Technician <span class="atCompany">Moser Consulting</span></h3>
 					<p class="subDetails">Aug 2026 &ndash; Present &middot; Indianapolis, Indiana</p>
-					<p>Combine enterprise IT support with systems administration, software development, security remediation and automation in a multi-client MSP environment.</p>
+					<p>I handle escalations for multiple clients and build <a href="#systems">internal tools</a> in Rust, Python and PowerShell.</p>
 					<ul class="roleBullets">
-						<li>Provide Tier 2/3-level troubleshooting across Windows, macOS, Microsoft 365, Entra ID, Intune, Active Directory, networking and endpoint security.</li>
-						<li>Provision and configure devices, manage identity and access, resolve deployment and licensing failures, and remediate BitLocker, endpoint protection and compliance issues.</li>
-						<li>Design, develop and deploy custom applications and automation in Rust, Python and PowerShell, using AI-assisted development to eliminate repetitive work and improve service delivery.</li>
-						<li>Build Model Context Protocol (MCP) integrations connecting AI assistants to enterprise workflows, including Jira time tracking and Microsoft 365 administration.</li>
-						<li>Develop tools for network discovery, remote troubleshooting, printer deployment, device provisioning and remote access.</li>
-						<li>Turn recurring operational problems into reusable solutions, improve technical documentation, and collaborate with engineering teams and leadership on technical improvements.</li>
+						<li>Provide Tier 2/3 support for Windows, macOS, Microsoft 365 and networking.</li>
+						<li>Manage access in Entra ID and Active Directory, resolve licensing issues and remediate endpoint security and compliance failures.</li>
+						<li>Work with engineers to turn recurring incidents into automation and document the fixes for other technicians.</li>
 					</ul>
 				</article>
 				<article>
 					<h3>Help Desk Support Specialist <span class="atCompany">One View, Inc.</span></h3>
 					<p class="subDetails">Dec 2025 &ndash; 2026 &middot; Indianapolis, Hybrid</p>
-					<p>Supported and improved dealership document-management workflows &mdash; scan stations, WebScan, Vault, PaperFlow, spooler services, data feeds, and production processing &mdash; and built the tooling that made them faster and less human-fragile.</p>
+					<p>Supported dealership document processing from the scan station through production.</p>
 					<ul class="roleBullets">
-						<li>Built internal support tooling to standardize workstation setup, scanner workflows, and decommissioning.</li>
-						<li>Created operational dashboards surfacing support and production metrics.</li>
-						<li>Developed automation scripts that cut repetitive tasks and improved consistency across endpoints.</li>
-						<li>Authored documentation and runbooks for repeatable workflows and escalation paths.</li>
-						<li>Mined case data and saved searches to catch missing feeds, no-scan accounts, and recurring issues early.</li>
+						<li>Increased document throughput roughly 60&times; with a Python tool that split files in a single pass and preserved the originals.</li>
+						<li>Built dashboards and data checks to flag missing feeds and accounts that stopped scanning.</li>
+						<li>Automated workstation setup, scanner configuration and decommissioning.</li>
 					</ul>
 				</article>
 				<article>
@@ -452,56 +478,6 @@
 			</div>
 		</section>
 
-		<!-- ── Lane A: Professional Systems & Internal Tools ── -->
-		<section id="systems" aria-labelledby="systems-title">
-			<div class="sectionTitle"><h2 id="systems-title">Professional Systems</h2></div>
-			<div class="sectionContent">
-				<p class="laneNote"><i data-feather="lock"></i> Selected professional engineering work &mdash; sanitized capability summaries, not source code.</p>
-
-				<div class="caseGrid">
-					<div class="caseStudy">
-						<div class="caseTop">
-							<span class="caseTag">Python &middot; Streaming</span>
-							<span class="csBadge">Private</span>
-						</div>
-						<h3>High-Throughput Document Processing Engine</h3>
-						<p>Streaming engine that detects and splits document boundaries in a single pass, preserves the source, and stages clean output for downstream ingestion &mdash; turning fragile manual steps into testable software. Replaced a legacy pipeline with a ~60&times;+ throughput improvement.</p>
-						<div class="caseFoot"><span class="caseRole">Builder</span> Performance &amp; correctness at scale</div>
-					</div>
-
-					<div class="caseStudy">
-						<div class="caseTop">
-							<span class="caseTag">Grafana &middot; Postgres &middot; Docker</span>
-							<span class="csBadge">Private</span>
-						</div>
-						<h3>Self-Hosted Observability Stack</h3>
-						<p>Application dashboarding and monitoring with LAN-vs-external access handling, driving live operational dashboards for a support and production team.</p>
-						<div class="caseFoot"><span class="caseRole">Builder / Maintainer</span> Monitoring &amp; self-hosted platform ops</div>
-					</div>
-
-					<div class="caseStudy">
-						<div class="caseTop">
-							<span class="caseTag">Python &middot; Validation</span>
-							<span class="csBadge">Private</span>
-						</div>
-						<h3>Financial Reconciliation Automation</h3>
-						<p>Turns messy monthly data exports into validated, observable PASS/FAIL results; rebuilt a fragile recurring reconciliation process from scratch into trustworthy automation.</p>
-						<div class="caseFoot"><span class="caseRole">Owner</span> End-to-end ownership of a recurring ops process</div>
-					</div>
-
-					<div class="caseStudy">
-						<div class="caseTop">
-							<span class="caseTag">PowerShell &middot; .NET</span>
-							<span class="csBadge">Private</span>
-						</div>
-						<h3>Internal Support Operations Platform</h3>
-						<p>Source of truth for support ops: runbooks, deployment automation, workstation provisioning, and tooling that makes day-to-day support repeatable and teachable across a team.</p>
-						<div class="caseFoot"><span class="caseRole">Builder / Maintainer</span> Operational knowledge systems</div>
-					</div>
-				</div>
-			</div>
-		</section>
-
 		<!-- ── Skills ───────────────────────────────────────── -->
 		<section id="skills" aria-labelledby="skills-title">
 			<div class="sectionTitle"><h2 id="skills-title">Skills</h2></div>
@@ -517,7 +493,7 @@
 					<div class="skillGroup">
 						<h3>Automation &amp; Internal Tools</h3>
 						<ul class="skillTags">
-							<li>Python</li><li>PowerShell</li><li>Go</li><li>Rust</li><li>C#</li><li>Java</li><li>TypeScript</li><li>.NET / WinForms</li><li>Browser Automation</li><li>CLI Tools</li><li>Desktop Utilities</li>
+							<li>Python</li><li>PowerShell</li><li>Go</li><li>Rust</li><li>C#</li><li>Java</li><li>TypeScript</li><li>.NET / WinForms</li><li>Playwright</li><li>Browser Automation</li><li>CLI Tools</li><li>Desktop Utilities</li>
 						</ul>
 					</div>
 					<div class="skillGroup">
@@ -535,7 +511,7 @@
 					<div class="skillGroup">
 						<h3>Infrastructure &amp; Systems</h3>
 						<ul class="skillTags">
-							<li>Windows</li><li>macOS</li><li>Linux</li><li>Microsoft 365</li><li>Entra ID</li><li>Active Directory</li><li>Intune</li><li>BitLocker</li><li>Endpoint Security</li><li>Identity &amp; Access</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>Azure</li><li>Microsoft Graph</li><li>Partner Center API</li><li>Code Signing</li><li>RMM</li><li>Monitoring</li><li>Networking</li><li>Proxmox</li><li>Homelab</li>
+							<li>Windows</li><li>macOS</li><li>Linux</li><li>Microsoft 365</li><li>Entra ID</li><li>Active Directory</li><li>Intune</li><li>BitLocker</li><li>Endpoint Security</li><li>Identity &amp; Access</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>Flux</li><li>Azure</li><li>Microsoft Graph</li><li>Partner Center API</li><li>Code Signing</li><li>RMM</li><li>Monitoring</li><li>Networking</li><li>Proxmox</li><li>Homelab</li>
 						</ul>
 					</div>
 					<div class="skillGroup">
