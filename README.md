@@ -47,6 +47,12 @@ work and public repos never share a grid.
 mirror the same changes into `src/` (or copy `docs/index.html` and
 `docs/style.css` over).
 
+The old GitHub Pages paths under `docs/spoolsmith/`, `docs/kvm-it/`,
+`docs/portGlass/` and `docs/tuldMi/` forward to the corresponding product
+and guide pages on `spillerstech.us`. These are specific to the old public
+domain. They preserve queries and section links in browsers with JavaScript
+and include a refresh and a plain link for browsers without it.
+
 ## Stack
 
 - HTML / CSS
